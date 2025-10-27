@@ -1,0 +1,2 @@
+node_modules
+*.env  # If you add env files later
